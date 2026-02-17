@@ -1,0 +1,503 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    margin: 0;
+}
+
+header .line {
+    background-color: #117050;
+    height: 10px;
+}
+
+.container {
+    max-width: 1140px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.bar {
+    background-color: #117050;
+    width: 168px;
+    height: 22px;
+}
+
+h1 {
+    font-weight: bold;
+    font-family: 'Oswald', sans-serif;
+    font-size: 90px;
+    line-height: 100px;
+    margin: 0;
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-weight: bold;
+    font-family: 'Oswald', sans-serif;
+    font-size: 35px;
+    line-height: 45px;
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+/* ===== HEADER ===== */
+.header--area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+}
+
+.header-left img {
+    width: 64px;
+    height: 64px;
+}
+
+.header--right {
+    display: flex;
+    align-items: center;
+}
+
+.header--search form {
+    display: flex;
+}
+
+.header--search input {
+    font-size: 16px;
+    padding: 8px 15px;
+    border: 1px solid #999;
+    outline: 0;
+    width: 100%;
+    max-width: 250px;
+}
+
+.header--search button {
+    border: 0;
+    background: transparent;
+    margin-left: -30px;
+    cursor: pointer;
+}
+
+.header--search button img {
+    width: 16px;
+    height: 16px;
+}
+
+.header--menu {
+    margin-left: 50px;
+    cursor: pointer;
+}
+
+.header--menu img {
+    width: 24px;
+    height: 24px;
+}
+
+/* ===== BANNER ===== */
+.banner {
+    background-image: url('IMG/bg.jpg');
+    background-position: center;
+    background-size: cover;
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.banner span {
+    font-size: 18px;
+}
+
+.banner--images {
+    margin-top: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.banner--images img {
+    width: 148px;
+    height: 148px;
+    border: 6px solid #117050;
+    border-radius: 50%;
+    margin-right: 30px;
+    object-fit: cover;
+}
+
+/* ===== AREAS ===== */
+.area1, .area2, .area3, .area4 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.area1--content, .area2--content, .area3--content, .area4--content {
+    padding: 80px;
+}
+
+.area1--quote {
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.area1--text, .area2--text, .area3--text, .area4--text {
+    margin-bottom: 30px;
+    line-height: 25px;
+}
+
+.area1 a, .area2 a, .area3 a, .area4 a {
+    display: inline-block;
+    border: 2px solid #117050;
+    padding: 10px 30px;
+    border-radius: 3px;
+    color: #117050;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.area1 a:hover, .area2 a:hover, .area3 a:hover, .area4 a:hover {
+    background-color: #117050;
+    color: #FFF;
+}
+
+.area1--img1 {
+    background-image: url(IMG/f2.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+}
+
+.area1--img2 {
+    grid-column: 2 / 3;
+    grid-row: 1 / 3;
+    background-image: url(IMG/f1.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.area2--img1 {
+    background-image: url(IMG/f4.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+}
+
+.area2--img2 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+    background-image: url(IMG/f3.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.area3--content {
+    padding: 200px 80px;
+    background-image: url(IMG/bg2.jpg);
+    background-size: cover;
+    background-position: left;
+}
+
+.area3--img1 {
+    background-image: url(IMG/f5.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+}
+
+.area4--img1 {
+    background-image: url(IMG/bg3.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.area5 {
+    background-image: url(IMG/bg4.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+}
+
+/* ===== TABLET (768px - 1140px) ===== */
+@media (min-width: 769px) and (max-width: 1140px) {
+    .container {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+    
+    h1 {
+        font-size: 75px;
+        line-height: 85px;
+    }
+    
+    .area1--content, .area2--content, .area3--content, .area4--content {
+        padding: 60px 40px;
+    }
+    
+    .banner--images img {
+        width: 130px;
+        height: 130px;
+        margin-right: 20px;
+    }
+}
+
+/* ===== TABLET (até 768px) ===== */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 60px;
+        line-height: 70px;
+    }
+    
+    h2 {
+        font-size: 28px;
+        line-height: 38px;
+    }
+    
+    .header--search input {
+        max-width: 180px;
+    }
+    
+    .banner {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+    
+    .banner--images img {
+        width: 120px;
+        height: 120px;
+        margin-right: 15px;
+    }
+    
+    .area1, .area2, .area4 {
+        grid-template-columns: 1fr;
+    }
+    
+    .area1--content, .area2--content, .area4--content {
+        padding: 60px 40px;
+    }
+    
+    .area1--img1 {
+        grid-row: 3;
+        height: 300px;
+    }
+    
+    .area1--img2 {
+        grid-column: auto;
+        grid-row: 2;
+        height: 400px;
+    }
+    
+    .area2--img1 {
+        grid-row: 3;
+        height: 300px;
+    }
+    
+    .area2--img2 {
+        grid-column: auto;
+        grid-row: 2;
+        height: 400px;
+    }
+    
+    .area3 {
+        grid-template-columns: 1fr;
+    }
+    
+    .area3--content {
+        padding: 100px 40px;
+    }
+    
+    .area3--img1 {
+        height: 400px;
+    }
+    
+    .area4--img1 {
+        height: 400px;
+        grid-row: 2;
+    }
+    
+    .area5 {
+        height: 400px;
+    }
+}
+
+/* ===== CELULAR GRANDE (426px - 600px) ===== */
+@media (max-width: 600px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    h1 {
+        font-size: 50px;
+        line-height: 60px;
+    }
+    
+    .header--area {
+        height: 80px;
+    }
+    
+    .header-left img {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .header--search input {
+        max-width: 140px;
+        padding: 6px 12px;
+    }
+    
+    .header--menu {
+        margin-left: 30px;
+    }
+    
+    .banner {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    
+    .banner span {
+        font-size: 16px;
+    }
+    
+    .banner--images {
+        gap: 10px;
+    }
+    
+    .banner--images img {
+        width: 100px;
+        height: 100px;
+        margin-right: 10px;
+        border-width: 4px;
+    }
+    
+    .area1--content, .area2--content, .area4--content {
+        padding: 50px 30px;
+    }
+    
+    .area3--content {
+        padding: 80px 30px;
+    }
+    
+    .bar {
+        width: 120px;
+        height: 18px;
+    }
+}
+
+/* ===== CELULAR PEQUENO (até 425px) ===== */
+@media (max-width: 425px) {
+    h1 {
+        font-size: 40px;
+        line-height: 48px;
+        margin-bottom: 20px;
+    }
+    
+    h2 {
+        font-size: 24px;
+        line-height: 32px;
+        margin-bottom: 15px;
+    }
+    
+    .header--search input {
+        max-width: 120px;
+        padding: 5px 10px;
+        font-size: 14px;
+    }
+    
+    .header--menu {
+        margin-left: 20px;
+    }
+    
+    .header--menu img {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .banner--images {
+        margin-top: 40px;
+        justify-content: center;
+    }
+    
+    .banner--images img {
+        width: 80px;
+        height: 80px;
+        margin-right: 8px;
+        border-width: 3px;
+    }
+    
+    .area1--content, .area2--content, .area4--content {
+        padding: 40px 20px;
+    }
+    
+    .area3--content {
+        padding: 60px 20px;
+    }
+    
+    .area1--text, .area2--text, .area3--text, .area4--text {
+        font-size: 14px;
+        line-height: 22px;
+        margin-bottom: 25px;
+    }
+    
+    .area1 a, .area2 a, .area3 a, .area4 a {
+        padding: 8px 25px;
+        font-size: 14px;
+    }
+    
+    .area1--img1, .area2--img1 {
+        height: 250px;
+    }
+    
+    .area1--img2, .area2--img2 {
+        height: 300px;
+    }
+    
+    .area3--img1 {
+        height: 300px;
+    }
+    
+    .area4--img1 {
+        height: 300px;
+    }
+    
+    .area5 {
+        height: 300px;
+    }
+    
+    .bar {
+        width: 100px;
+        height: 16px;
+        margin-bottom: 15px;
+    }
+    
+    footer {
+        padding: 15px !important;
+        font-size: 14px;
+    }
+}
+
+/* ===== CELULAR MUITO PEQUENO (até 320px) ===== */
+@media (max-width: 320px) {
+    h1 {
+        font-size: 32px;
+        line-height: 38px;
+    }
+    
+    .header--search input {
+        max-width: 100px;
+    }
+    
+    .header--menu {
+        margin-left: 15px;
+    }
+    
+    .banner--images img {
+        width: 70px;
+        height: 70px;
+        margin-right: 5px;
+    }
+    
+    .area1--content, .area2--content, .area4--content {
+        padding: 30px 15px;
+    }
+}
